@@ -36,6 +36,8 @@ first_line: śrī-rūpa-mañjarī-pada sei mora sampada
     hā hā prabhu kara dayā    deha more pada-chhāyā
         narottama la-ila śaraṇa
 
+---
+
 ## Commentary by Śrīla B.R. Śrīdhar Dev-Goswāmī Mahārāj:
 
 #### 1
