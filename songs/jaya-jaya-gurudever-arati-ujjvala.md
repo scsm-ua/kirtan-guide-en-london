@@ -2,6 +2,7 @@
 page: 44
 author: Śrīpād B.A. Paramahaṁsa Mahārāj
 first_line: jaya jaya gurudever ārati ujjvala
+lastmod: 2026-09-13
 ---
 
 # Śrī Guru Ārati

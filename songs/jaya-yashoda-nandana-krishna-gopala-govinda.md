@@ -2,6 +2,7 @@
 page: 263
 author: Śrīla Bhakti Vinod Ṭhākur
 first_line: (jaya) yaśodā-nandana kṛṣṇa gopāla govinda
+lastmod: 2026-09-13
 ---
 
 # Jaya Yaśodā Nandana Kṛṣṇa

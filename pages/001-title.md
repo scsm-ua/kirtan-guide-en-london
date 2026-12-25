@@ -1,6 +1,7 @@
 ---
 page: 1
 title: Front page
+lastmod: 2026-11-03
 ---
 
 <div style="text-align: center;">

@@ -2,6 +2,7 @@
 page: 159
 author: Kālidās
 first_line: e ghora-saṁsāre paḍiyā mānava
+lastmod: 2026-09-13
 ---
 
 # E Ghora-saṁsāre

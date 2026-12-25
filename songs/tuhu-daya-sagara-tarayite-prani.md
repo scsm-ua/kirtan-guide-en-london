@@ -6,6 +6,7 @@ alt_first_lines:
   - Śrī Śikṣāṣṭakam – Verse 2
   - Śrī Śikṣāṣṭakam – Kīrtan 2
   - nāmnām akāri bahudhā nija-sarva-śaktis
+lastmod: 2026-10-18
 ---
 
 # Śrī Śikṣāṣṭakam

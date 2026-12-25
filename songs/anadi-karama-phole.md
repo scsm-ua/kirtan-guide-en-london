@@ -6,6 +6,7 @@ alt_first_lines:
   - Śrī Śikṣāṣṭakam – Verse 5
   - Śrī Śikṣāṣṭakam – Kīrtan 5
   - ayi nanda-tanuja kiṅkaraṁ
+lastmod: 2026-10-18
 ---
 
 # Śrī Śikṣāṣṭakam

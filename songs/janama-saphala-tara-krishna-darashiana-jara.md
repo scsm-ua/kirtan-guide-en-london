@@ -2,6 +2,7 @@
 page: 275
 author: Śrīla Bhakti Vinod Ṭhākur
 first_line: janama saphala tāra kṛṣṇa-daraśana yāra
+lastmod: 2026-09-19
 ---
 
 # Rūpa-kīrtan

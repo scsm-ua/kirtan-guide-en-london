@@ -1,6 +1,7 @@
 ---
 page: 14
 title: My Advice
+lastmod: 2026-10-18
 ---
 
 <div style="text-align: center;">

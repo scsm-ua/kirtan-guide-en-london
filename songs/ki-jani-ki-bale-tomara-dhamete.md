@@ -2,6 +2,7 @@
 page: 170
 author: Śrīla Bhakti Vinod Ṭhākur
 first_line: ki jāni ki bale tomāra dhāmete
+lastmod: 2026-09-13
 ---
 
 # Goptṛtve Varaṇa

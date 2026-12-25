@@ -2,6 +2,7 @@
 page: 261
 author: Śrīla Kṛṣṇadās Kavirāj Goswāmī
 first_line: jaya rādhe jaya kṛṣṇa jaya vṛndāvana
+lastmod: 2026-09-16
 ---
 
 # Śrī Vraja Dhām Mahimāmṛta

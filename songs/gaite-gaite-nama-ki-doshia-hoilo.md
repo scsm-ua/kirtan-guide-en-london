@@ -6,6 +6,7 @@ alt_first_lines:
   - Śrī Śikṣāṣṭakam – Verse 7
   - Śrī Śikṣāṣṭakam – Kīrtan 7 (a)
   - yugāyitaṁ nimeṣeṇa chakṣuṣā prāvṛṣāyitam
+lastmod: 2026-10-18
 ---
 
 # Śrī Śikṣāṣṭakam

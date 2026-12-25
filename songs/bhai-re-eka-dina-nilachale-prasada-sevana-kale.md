@@ -3,6 +3,7 @@ page: 72
 author: Śrīla Bhakti Vinod Ṭhākur
 first_line: bhāi re! eka-dina nīlāchale prasāda-sevana-kāle
 alt_first_lines: eka-dina nīlāchale prasāda-sevana-kāle
+lastmod: 2026-09-15
 ---
 
 # Nīlāchale Prasāda-sevana

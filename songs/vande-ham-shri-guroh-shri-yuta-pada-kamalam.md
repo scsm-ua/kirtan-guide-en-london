@@ -2,6 +2,7 @@
 page: 15
 author: Śrīla Kṛṣṇadās Kavirāj Goswāmī
 first_line: vande ’haṁ śrī-guroḥ śrī-yuta-pada-kamalaṁ
+lastmod: 2026-09-15
 ---
 
 # Vandanā

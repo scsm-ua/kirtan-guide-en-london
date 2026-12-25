@@ -2,6 +2,7 @@
 page: 17
 author: Śrīla Bhakti Sundar Govinda Dev-Goswāmī Mahārāj
 first_line: devaṁ divya-tanuṁ suchanda-vadanaṁ bālārka-chelāñchitaṁ
+lastmod: 2026-09-15
 ---
 
 # Śrīla Bhakti Rakṣak Śrīdhar Dev-Goswāmī Mahārāj

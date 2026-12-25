@@ -2,6 +2,7 @@
 page: 131
 author: Śrīla Lochan Dās Ṭhākur
 first_line: avatāra sāra gorā avatāra
+lastmod: 2026-09-13
 ---
 
 # Avatāra Sāra

@@ -3,6 +3,7 @@ page: 71
 author: Śrīla Bhakti Vinod Ṭhākur
 first_line: bhāi re! śachīra aṅgane kabhu
 alt_first_lines: śachīra aṅgane kabhu mādhavendra purī prabhu
+lastmod: 2026-09-15
 ---
 
 # Nabadwīpe Prasāda-sevana

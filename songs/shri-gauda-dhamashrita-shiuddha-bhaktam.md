@@ -2,6 +2,7 @@
 page: 299
 author: Śrīla Bhakti Rakṣak Śrīdhar Dev-Goswāmī Mahārāj
 first_line: śrī-gauḍa-dhāmāśrita-śuddha-bhaktaṁ
+lastmod: 2026-09-13
 ---
 
 # Śrīla Gaura Kiśor Dās Bābājī Mahārāj Aṣṭakam

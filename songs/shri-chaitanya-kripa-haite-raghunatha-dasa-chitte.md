@@ -2,6 +2,7 @@
 page: 291
 no-author: 1
 first_line: śrī-chaitanya-kṛpā haite raghunātha-dāsa-chitte
+lastmod: 2026-09-19
 ---
 
 # Śrīla Raghunāth Dās Goswāmī Śochaka

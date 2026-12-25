@@ -6,6 +6,7 @@ alt_first_lines:
   - Śrī Śikṣāṣṭakam – Verse 8
   - Śrī Śikṣāṣṭakam – Kīrtan 8 (a)
   - āśliṣya vā pāda-ratāṁ pinaṣṭu mām
+lastmod: 2026-10-18
 ---
 
 # Śrī Śikṣāṣṭakam

@@ -2,6 +2,7 @@
 page: 323
 author: Śrīla Bhakti Sundar Govinda Dev-Goswāmī Mahārāj
 first_line: śrī-svarūpa-rāya-rūpa-jīva-bhāva-sambharaṁ
+lastmod: 2026-09-13
 ---
 
 # Praṇām Mantras

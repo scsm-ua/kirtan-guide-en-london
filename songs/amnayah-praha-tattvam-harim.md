@@ -3,6 +3,7 @@ page: 317
 author: Śrīla Bhakti Vinod Ṭhākur
 first_line: āmnāyaḥ prāha tattvaṁ harim
 alt_first_lines: Daśa-mūla-tattva
+lastmod: 2026-09-19
 ---
 
 # Daśa-mūla-tattva

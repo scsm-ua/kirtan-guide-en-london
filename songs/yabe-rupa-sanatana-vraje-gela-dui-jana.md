@@ -2,6 +2,7 @@
 page: 290
 no-author: 1
 first_line: yabe rūpa-sanātana vraje gelā dui jana
+lastmod: 2026-09-19
 ---
 
 # Śrīla Raghunāth Dās Goswāmī Śochaka

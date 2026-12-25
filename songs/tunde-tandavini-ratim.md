@@ -2,6 +2,7 @@
 page: 199
 author: Śrīla Rūpa Goswāmī Prabhu
 first_line: tuṇḍe tāṇḍavinī ratiṁ
+lastmod: 2026-09-19
 ---
 
 # The Nectarean Holy Name

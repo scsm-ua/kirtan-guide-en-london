@@ -2,6 +2,7 @@
 page: 134
 author: Śrīla Nayanānanda Dās
 first_line: kali-ghora timire garasala jagajana
+lastmod: 2026-09-13
 ---
 
 # Kali-ghora Timire

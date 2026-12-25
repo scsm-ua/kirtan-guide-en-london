@@ -2,6 +2,7 @@
 page: 271
 author: Śrīla Rūpa Goswāmī Prabhu
 first_line: he deva bhavantaṁ vande
+lastmod: 2026-09-13
 ---
 
 # Śrī Kṛṣṇa-vandanā

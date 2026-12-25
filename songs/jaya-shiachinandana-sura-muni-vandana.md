@@ -2,6 +2,7 @@
 page: 51
 author: Śrīla Bhakti Rakṣak Śrīdhar Dev-Goswāmī Mahārāj
 first_line: jaya śachī-nandana sura-muni-vandana
+lastmod: 2026-09-16
 ---
 
 # Śrī Śachīnandana-vandanā

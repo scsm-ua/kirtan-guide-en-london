@@ -1,6 +1,7 @@
 ---
 page: 2
 title: Copyright
+lastmod: 2026-10-18
 ---
 
 **Published, printed, and bound in the United Kingdom by:**

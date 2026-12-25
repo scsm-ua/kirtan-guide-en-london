@@ -2,6 +2,7 @@
 page: 180
 author: Śrī Vidyāpati
 first_line: tātala saikate vāri bindu-sama
+lastmod: 2026-09-13
 ---
 
 # Tātala Saikate

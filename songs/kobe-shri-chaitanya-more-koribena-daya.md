@@ -2,6 +2,7 @@
 page: 77
 author: Śrīla Bhakti Vinod Ṭhākur
 first_line: kabe śrī-chaitanya more karibena dayā
+lastmod: 2026-09-13
 ---
 
 # Dainya Prārthanā Gīti

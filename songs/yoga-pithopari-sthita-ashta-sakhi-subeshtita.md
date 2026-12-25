@@ -3,6 +3,7 @@ page: 206
 author: Śrīla Bhakti Vinod Ṭhākur
 first_line: yoga-pīṭhopari-sthita aṣṭa-sakhī-suveṣṭita
 alt_first_lines: Śrī Śikṣāṣṭakam – Kīrtan 8 (b)
+lastmod: 2026-11-18
 ---
 
 # Śrī Śikṣāṣṭakam

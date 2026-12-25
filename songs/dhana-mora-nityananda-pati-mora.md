@@ -2,6 +2,7 @@
 page: 124
 author: Śrīla Narottam Dās Ṭhākur
 first_line: dhana mora nityānanda pati mora gaurachandra
+lastmod: 2026-09-13
 ---
 
 # Sva-niṣṭha

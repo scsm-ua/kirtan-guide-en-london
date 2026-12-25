@@ -2,6 +2,7 @@
 page: 318
 author: Śrīla Bhakti Rakṣak Śrīdhar Dev-Goswāmī Mahārāj
 first_line: guru-rūpa-virājita-nanda-sutaṁ
+lastmod: 2026-09-13
 ---
 
 # Śrī Gaurahari-kusuma Stavāṣṭakam

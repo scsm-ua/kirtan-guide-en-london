@@ -2,6 +2,7 @@
 page: 116
 author: Śrīla Bhakti Vinod Ṭhākur
 first_line: gurudeva! kabe tava karuṇā-prakāśe
+lastmod: 2026-09-13
 ---
 
 # Gurudeva! Kabe Tava Karuṇā-prakāśe

@@ -2,6 +2,7 @@
 page: 23
 author: Śrīla Kṛṣṇadās Kavirāj Goswāmī
 first_line: jayatāṁ suratau paṅgor mama manda-mater gatī
+lastmod: 2026-09-13
 ---
 
 # Śrī Śrī Guru Gaurāṅga Rādhā Madana-Mohanjīu

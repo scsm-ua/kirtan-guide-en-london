@@ -2,6 +2,7 @@
 page: 139
 author: Śrīla Vṛndāvan Dās Ṭhākur
 first_line: vimala hema jini tanu anupama re!
+lastmod: 2026-09-13
 ---
 
 # Vimala Hema Jini

@@ -2,6 +2,7 @@
 page: 158
 author: Śrīla Narottam Dās Ṭhākur
 first_line: ki-rūpe pāiba sevā muñi durāchāra
+lastmod: 2026-09-13
 ---
 
 # Ki-rūpe Pāiba Sevā

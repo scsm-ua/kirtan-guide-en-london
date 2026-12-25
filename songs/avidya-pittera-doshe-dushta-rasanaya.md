@@ -5,6 +5,7 @@ first_line: avidyā pittera doṣe duṣṭa rasanāya
 alt_first_lines:
   - Śrī Śrī Upadeśāmṛta – Verse 7
   - syāt kṛṣṇa-nāma-charitādi-sitāpy avidyā
+lastmod: 2026-10-18
 ---
 
 # Śrī Śrī Upadeśāmṛta

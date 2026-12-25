@@ -6,6 +6,7 @@ alt_first_lines:
   - Śrī Śikṣāṣṭakam – Verse 4
   - Śrī Śikṣāṣṭakam – Kīrtan 4
   - na dhanaṁ na janaṁ na sundarīṁ
+lastmod: 2026-10-18
 ---
 
 # Śrī Śikṣāṣṭakam

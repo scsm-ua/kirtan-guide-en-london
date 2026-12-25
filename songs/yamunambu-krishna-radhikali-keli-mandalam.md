@@ -7,6 +7,7 @@ styles:
   verses:
     inline:
       bold: false
+lastmod: 2026-09-13
 ---
 
 # Śrī Śrī Prema-dhāma-deva Stotram

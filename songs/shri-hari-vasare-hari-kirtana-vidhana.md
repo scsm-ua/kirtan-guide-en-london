@@ -2,6 +2,7 @@
 page: 243
 author: Śrīla Vṛndāvan Dās Ṭhākur
 first_line: śrī-hari-vāsare hari-kīrtana-vidhāna
+lastmod: 2026-09-13
 ---
 
 # Śrī Hari-vāsara Gīti

@@ -2,6 +2,7 @@
 page: 234
 author: Śrīla Vyasādeva
 first_line: namas te narasiṁhāya
+lastmod: 2026-09-19
 ---
 
 # Śrī Nṛsiṁha Praṇām

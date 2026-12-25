@@ -2,6 +2,7 @@
 page: 140
 author: Śrīla Bhakti Vinod Ṭhākur
 first_line: aṅga-upāṅga-astra-pārṣada-saṅge
+lastmod: 2026-09-13
 ---
 
 # Aṅga-upāṅga-astra-pārṣada-saṅge

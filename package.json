@@ -15,9 +15,10 @@
     "build": "songbook-build",
     "test": "songbook-validate",
     "update-authors": "npm run build && songbook-list-authors > authors.log",
-    "test:authors": "songbook-test-authors"
+    "test:authors": "songbook-test-authors",
+    "lastmod": "songbook-lastmod"
   },
   "dependencies": {
-    "songbook-md-json-parser": "github:scsm-ua/songbook-md-json-parser#v1.9.0"
+    "songbook-md-json-parser": "github:scsm-ua/songbook-md-json-parser#v1.10.0"
   }
 }

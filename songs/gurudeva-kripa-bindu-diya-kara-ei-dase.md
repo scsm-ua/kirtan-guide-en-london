@@ -2,6 +2,7 @@
 page: 52
 author: Śrīla Bhakti Vinod Ṭhākur
 first_line: gurudeva! kṛpā-bindu diyā kara’ ei dāse
+lastmod: 2026-09-13
 ---
 
 # Gurudeva!

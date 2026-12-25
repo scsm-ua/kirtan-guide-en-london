@@ -2,6 +2,7 @@
 page: 79
 author: Śrīla Narottam Dās Ṭhākur
 first_line: śrī-guru-charaṇa-padma kevala-bhakati-sadma
+lastmod: 2026-09-13
 ---
 
 # Śrī-Guru-Vaiṣṇava Māhātmya Gīti

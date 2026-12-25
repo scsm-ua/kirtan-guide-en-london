@@ -2,6 +2,7 @@
 page: 288
 author: Śrīla Narottam Dās Ṭhākur
 first_line: rādhā-kṛṣṇa prāṇa mora jugala-kiśora
+lastmod: 2026-09-13
 ---
 
 # Sakhi-vṛnde Vijñaptiḥ

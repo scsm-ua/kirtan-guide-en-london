@@ -2,6 +2,7 @@
 page: 125
 author: Śrīla Lochan Dās Ṭhākur
 first_line: nitāi guṇamaṇi āmāra nitāi guṇamaṇi
+lastmod: 2026-09-13
 ---
 
 # Nitāi Guṇamaṇi Āmāra

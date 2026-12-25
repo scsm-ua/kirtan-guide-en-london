@@ -2,6 +2,7 @@
 page: 327
 author: Śrīla Bhakti Sundar Govinda Dev-Goswāmī Mahārāj
 first_line: devādidevam-ahibhūṣaṇam-indukāśaṁ
+lastmod: 2026-09-13
 ---
 
 # Gaṅgādhara Sadāśiva Praṇām-mantram

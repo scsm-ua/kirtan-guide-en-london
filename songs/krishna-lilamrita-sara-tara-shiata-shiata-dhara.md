@@ -2,6 +2,7 @@
 page: 209
 author: Śrīla Kṛṣṇadās Kavirāj Goswāmī
 first_line: kṛṣṇa-līlāmṛta-sāra, tāra śata śata dhāra
+lastmod: 2026-09-13
 ---
 
 # The Real Essence of Nectar

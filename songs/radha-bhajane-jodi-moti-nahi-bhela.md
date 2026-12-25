@@ -2,6 +2,7 @@
 page: 284
 author: Śrīla Bhakti Vinod Ṭhākur
 first_line: rādha-bhajane yadi mati nāhi bhelā
+lastmod: 2026-09-13
 ---
 
 # Śrī Rādhāṣṭaka

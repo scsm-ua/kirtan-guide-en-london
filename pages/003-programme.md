@@ -1,6 +1,7 @@
 ---
 page: 3
 title: Framework of The Daily Programme
+lastmod: 2026-10-18
 ---
 
 <style>

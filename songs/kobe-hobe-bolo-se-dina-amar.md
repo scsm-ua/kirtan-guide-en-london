@@ -2,6 +2,7 @@
 page: 183
 author: Śrīla Bhakti Vinod Ṭhākur
 first_line: kabe ha’be bala se-dina āmāra
+lastmod: 2026-09-19
 ---
 
 # Kabe Ha’be Bala

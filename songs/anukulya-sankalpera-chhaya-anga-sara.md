@@ -5,6 +5,7 @@ first_line: ānukūlya-saṅkalpera chhaya aṅga sāra
 alt_first_lines:
   - Śrī Śrī Upadeśāmṛta – Verse 3
   - utsāhān niśchayād dhairyāt tat-tat-karma-pravartanāt
+lastmod: 2026-10-18
 ---
 
 # Śrī Śrī Upadeśāmṛta

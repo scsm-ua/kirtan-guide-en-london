@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "commits": {
+    "104f5f37c4cce4a7c6ee84d99a5080e48e55a2bb": {
+      "date": "2026-09-13",
+      "subject": "songs: format, fix titles, authors",
+      "files": [
+        "songs/udilo-aruna-puraba-bhage.md"
+      ]
+    },
+    "2c1fb2e7265c475e06a08ef92784bdff5a9011c6": {
+      "date": "2026-09-19",
+      "subject": "review songs",
+      "files": [
+        "songs/radha-madhava-kunja-bihari.md"
+      ]
+    },
+    "50a02701246ea47a2dd52848506a3a2cb9efdcdb": {
+      "date": "2026-09-20",
+      "subject": "update headings newlines",
+      "files": [
+        "songs/bhagyadhishia-tvadiyo-vimala-sukhamayah.md",
+        "songs/bhayabhanjana-jayashiamsana.md",
+        "songs/devadidevam-ahibhushanam-indukashiam.md",
+        "songs/guror-guro-me-paramo-gurus-tvam.md",
+        "songs/guru-rupa-virajita-nanda-sutam.md",
+        "songs/jaya-guru-maharaja-jati-rajeshvara.md",
+        "songs/jaya-guru-maharaja-karuna-sagara.md",
+        "songs/jaya-jaya-girirajer-arati-vishiala.md",
+        "songs/jaya-jaya-girirajer-arotiko-shobha.md",
+        "songs/jaya-jaya-gurudever-arati-ujjvala.md",
+        "songs/maha-bhaya-shiankula-e-bhava-tarangini.md",
+        "songs/naumi-shri-gurupadabjam.md",
+        "songs/nava-nalina-ganjitam-kusuma-dala.md",
+        "songs/nite-yasmin-nishiante-nayana-jala-bharaih.md",
+        "songs/shri-gauda-dhamashrita-shiuddha-bhaktam.md",
+        "songs/shrimach-chaitanyapadau-chara.md",
+        "songs/yo-nanto-nanta-vaktrair-niravadhi.md"
+      ]
+    },
+    "c7f8f3aff30ea660d7680c598fe38e5146ce27b5": {
+      "date": "2026-09-15",
+      "subject": "review formatting to page 83",
+      "files": [
+        "songs/bhaja-re-bhaja-re-amar-mana-ati-manda.md",
+        "songs/jaya-jaya-gaurachander-arotiko-shobha.md",
+        "songs/udilo-aruna-puraba-bhage.md"
+      ]
+    }
+  }
+}

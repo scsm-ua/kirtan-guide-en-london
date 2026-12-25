@@ -2,6 +2,7 @@
 page: 166
 author: Śrīla Bhakti Rakṣak Śrīdhar Dev-Goswāmī Mahārāj
 first_line: bhagavad-bhaktitaḥ sarvam
+lastmod: 2026-09-13
 ---
 
 # You Will Receive Everything

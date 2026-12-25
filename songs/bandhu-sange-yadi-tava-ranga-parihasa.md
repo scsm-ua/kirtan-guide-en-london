@@ -3,6 +3,7 @@ page: 269
 no-author: 1
 first_line: bandhu-saṅge yadi tava raṅga parihāsa
 alt_first_lines: smerāṁ bhaṅgī-traya-parichitāṁ sāchi-vistīrṇa-dṛṣṭiṁ
+lastmod: 2026-10-18
 ---
 
 # Keśi Tīrtha Upakaṇṭhe

@@ -2,6 +2,7 @@
 page: 312
 author: Śrīla Bhakti Rakṣak Śrīdhar Dev-Goswāmī Mahārāj
 first_line: yo ’nanto ’nanta-vaktrair niravadhi
+lastmod: 2026-09-13
 ---
 
 # Śrī Śrīman Nityānanda Dvādaśakam

@@ -2,6 +2,7 @@
 page: 25
 author: Śrīla Kṛṣṇadās Kavirāj Goswāmī
 first_line: śrīmān rāsa-rasārambhī vaṁśī-vaṭa-taṭa-sthitaḥ
+lastmod: 2026-09-15
 ---
 
 # Śrī-Śrī-Guru-Gaurāṅga-Rādhā-Gopīnāthjīu

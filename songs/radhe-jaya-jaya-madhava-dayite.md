@@ -2,6 +2,7 @@
 page: 287
 author: Śrīla Rūpa Goswāmī Prabhu
 first_line: rādhe jaya jaya mādhava-dayite
+lastmod: 2026-09-13
 ---
 
 # Śrī Śrī Rādhikā-stutiḥ

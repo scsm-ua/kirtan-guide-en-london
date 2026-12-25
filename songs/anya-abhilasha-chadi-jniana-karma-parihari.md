@@ -2,6 +2,7 @@
 page: 187
 author: Śrīla Narottam Dās Ṭhākur
 first_line: anya-abhilāṣa chhāḍi’ jñāna-karma parihari’
+lastmod: 2026-09-13
 ---
 
 # Anya-abhilāṣa Chhāḍi

@@ -5,6 +5,7 @@ first_line: jaya ‘guru-mahārāja’ yati-rājeśvara
 styles:
   verses:
     align: left
+lastmod: 2026-09-15
 ---
 
 # Śrī Guru-ārati-stuti

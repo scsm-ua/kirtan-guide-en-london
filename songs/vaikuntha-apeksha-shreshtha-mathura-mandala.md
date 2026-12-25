@@ -5,6 +5,7 @@ first_line: vaikuṇṭha apekṣā śreṣṭha māthura-maṇḍala
 alt_first_lines:
   - Śrī Śrī Upadeśāmṛta – Verse 9
   - vaikuṇṭhāj janito varā madhu-purī tatrāpi rāsotsavād
+lastmod: 2026-10-18
 ---
 
 # Śrī Śrī Upadeśāmṛta

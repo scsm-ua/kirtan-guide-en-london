@@ -2,6 +2,7 @@
 page: 301
 author: Śrīla Bhakti Rakṣak Śrīdhar Dev-Goswāmī Mahārāj
 first_line: guror guro me paramo gurus tvaṁ
+lastmod: 2026-09-13
 ---
 
 # Śrīmad Gaura Kiśora Namaskāra Daśakam

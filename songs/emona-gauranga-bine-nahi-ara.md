@@ -2,6 +2,7 @@
 page: 137
 author: Śrīla Premānanda Dās
 first_line: emana gaurāṅga vine nāhi āra
+lastmod: 2026-09-13
 ---
 
 # Emana Gaurāṅga Vine Nāhi Āra

@@ -2,6 +2,7 @@
 page: 83
 author: Śrīla Bhakti Rakṣak Śrīdhar Dev-Goswāmī Mahārāj
 first_line: sujanārbuda-rādhita-pāda-yugaṁ
+lastmod: 2026-09-13
 ---
 
 # Śrī Śrī Prabhupād-padma Stavaka

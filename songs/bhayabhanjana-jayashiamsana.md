@@ -2,6 +2,7 @@
 page: 224
 author: Śrīla Bhakti Rakṣak Śrīdhar Dev-Goswāmī Mahārāj
 first_line: bhayabhañjana jayaśaṁsana-karuṇāyata-nayanam
+lastmod: 2026-09-13
 ---
 
 # Śrī Dayita Dāsa Praṇati Pañchakam

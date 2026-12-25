@@ -2,6 +2,7 @@
 page: 69
 no-author: 1
 first_line: mahāprasāde govinde nāma-brahmaṇi vaiṣṇave
+lastmod: 2026-09-13
 ---
 
 # Honouring Prasādam

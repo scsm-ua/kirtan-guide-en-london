@@ -2,6 +2,7 @@
 page: 308
 author: Śrīla Bhakti Rakṣak Śrīdhar Dev-Goswāmī Mahārāj
 first_line: śrīmach-chaitanya-pādau chara-kamala-yugau
+lastmod: 2026-09-13
 ---
 
 # Śrīmad Rūpa-pāda-rajaḥ-prārthanā-daśakam

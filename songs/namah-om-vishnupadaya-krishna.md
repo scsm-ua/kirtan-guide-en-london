@@ -2,6 +2,7 @@
 page: 27
 author: Śrīla Bhakti Sundar Govinda Dev-Goswāmī Mahārāj
 first_line: namaḥ om viṣṇupādaya kṛṣṇa-preṣṭhāya bhūtale
+lastmod: 2026-09-15
 ---
 
 # Śrīla A.C. Bhaktivedānta Swāmī Prabhupād

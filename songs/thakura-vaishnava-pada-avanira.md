@@ -2,6 +2,7 @@
 page: 118
 author: Śrīla Narottam Dās Ṭhākur
 first_line: ṭhākura vaiṣṇava-pada avanīra susampada
+lastmod: 2026-09-13
 ---
 
 # Ṭhākura Vaiṣṇava-pada
