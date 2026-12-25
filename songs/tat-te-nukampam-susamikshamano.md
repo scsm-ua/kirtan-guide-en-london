@@ -2,6 +2,7 @@
 page: 311
 no-author: 1
 first_line: tat te ’nukampāṁ susamīkṣamāṇo
+lastmod: 2026-09-13
 ---
 
 # The Highest Type of Regulation

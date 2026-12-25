@@ -2,6 +2,7 @@
 page: 185
 author: Śrīla Bhakti Vinod Ṭhākur
 first_line: durlabha mānava-janma labhiyā saṁsāre
+lastmod: 2026-09-13
 ---
 
 # Durlabha Mānava-janma

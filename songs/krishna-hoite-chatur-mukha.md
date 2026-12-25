@@ -2,6 +2,7 @@
 page: 221
 author: Bhagavān Śrīla Bhakti Siddhānta Saraswatī Ṭhākur
 first_line: kṛṣṇa haite chatur-mukha
+lastmod: 2026-09-13
 ---
 
 # Śrī Guru Paramparā

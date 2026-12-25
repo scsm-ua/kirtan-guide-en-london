@@ -2,6 +2,7 @@
 page: 123
 author: Śrīla Narottam Dās Ṭhākur
 first_line: nitāi-pada-kamala koṭī-chandra-suśītala
+lastmod: 2026-09-13
 ---
 
 # Manaḥ Śikṣā

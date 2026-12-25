@@ -2,6 +2,7 @@
 page: 226
 author: Śrī Gopāl Govinda Mahānta
 first_line: jayare jayare jaya paramahaṁsa mahāśaya
+lastmod: 2026-09-13
 ---
 
 # Āchārya-vandanā

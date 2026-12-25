@@ -5,6 +5,7 @@ first_line: pralaya-payodhi-jale dhṛtavān asi vedaṁ
 styles:
   verses:
     wide: false
+lastmod: 2026-09-13
 ---
 
 # Śrī Daśāvatār Stotram

@@ -2,6 +2,7 @@
 page: 277
 author: Śrīla Bhakti Vinod Ṭhākur
 first_line: śuna he rasika-jana kṛṣṇa-guṇa-agaṇana
+lastmod: 2026-09-13
 ---
 
 # Guṇa-kīrtana

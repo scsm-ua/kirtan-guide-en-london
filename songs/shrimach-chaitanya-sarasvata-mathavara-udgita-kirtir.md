@@ -2,6 +2,7 @@
 page: 28
 author: Śrīla Bhakti Rakṣak Śrīdhar Dev-Goswāmī Mahārāj
 first_line: śrīmach-chaitanya-sārasvata
+lastmod: 2026-09-13
 ---
 
 # The Glory of Śrī Chaitanya Sāraswat Maṭh

@@ -5,6 +5,7 @@ first_line: asat-saṅga tyāji’ sādhu-saṅga kara bhāi
 alt_first_lines:
   - Śrī Śrī Upadeśāmṛta – Verse 4
   - dadāti pratigṛhṇāti guhyam ākhyāti pṛchchhati
+lastmod: 2026-10-18
 ---
 
 # Śrī Śrī Upadeśāmṛta

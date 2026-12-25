@@ -5,6 +5,7 @@ first_line: asat lakṣaṇa-hīna gāya kṛṣṇa-nāma
 alt_first_lines:
   - Śrī Śrī Upadeśāmṛta – Verse 5
   - kṛṣṇeti yasya giri taṁ manasādriyeta
+lastmod: 2026-10-18
 ---
 
 # Śrī Śrī Upadeśāmṛta

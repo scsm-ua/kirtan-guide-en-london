@@ -6,6 +6,7 @@ alt_first_lines:
   - Śrī Śikṣāṣṭakam – Verse 6
   - Śrī Śikṣāṣṭakam – Kīrtan 6
   - nayanaṁ galad-aśru-dhārayā
+lastmod: 2026-10-18
 ---
 
 # Śrī Śikṣāṣṭakam

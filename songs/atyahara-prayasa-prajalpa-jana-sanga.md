@@ -5,6 +5,7 @@ first_line: atyāhāra prayāsa prajalpa jana-saṅga
 alt_first_lines:
   - Śrī Śrī Upadeśāmṛta – Verse 2
   - atyāhāraḥ prayāsaś cha prajalpo niyamāgrahaḥ
+lastmod: 2026-10-18
 ---
 
 # Śrī Śrī Upadeśāmṛta

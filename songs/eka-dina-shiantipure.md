@@ -3,6 +3,7 @@ page: 70
 author: Śrīla Bhakti Vinod Ṭhākur
 first_line: bhāi re! eka-dina śāntipure prabhu advaitera ghare
 alt_first_lines: eka-dina śāntipure prabhu advaitera ghare
+lastmod: 2026-09-15
 ---
 
 # Śāntipure Prasāda-sevana

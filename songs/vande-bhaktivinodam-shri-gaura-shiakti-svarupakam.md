@@ -2,6 +2,7 @@
 page: 20
 author: Śrīla Bhakti Rakṣak Śrīdhar Dev-Goswāmī Mahārāj
 first_line: vande bhaktivinodaṁ śrī-gaura-śakti-svarūpakam
+lastmod: 2026-09-15
 ---
 
 # Śrīla Sachchidānanda Bhakti Vinod Ṭhākur

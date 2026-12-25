@@ -2,6 +2,7 @@
 page: 324
 author: Śrīla Bhakti Sundar Govinda Dev-Goswāmī Mahārāj
 first_line: naumi śrī-gurupādābjaṁ yatirājeśvareśvaraṁ
+lastmod: 2026-09-19
 ---
 
 # Praṇati Daśakam

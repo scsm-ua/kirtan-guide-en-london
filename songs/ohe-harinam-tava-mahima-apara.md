@@ -2,6 +2,7 @@
 page: 153
 author: Śrīla Bhakti Vinod Ṭhākur
 first_line: ohe harināma, tava mahimā apāra
+lastmod: 2026-09-13
 ---
 
 # Śrī Nāmāṣṭakam 7

@@ -5,6 +5,7 @@ first_line: guru-kṛpā-bale labhi’ sambandha-vijñāna
 alt_first_lines:
   - Śrī Śrī Upadeśāmṛta – Verse 1
   - vācho vegaṁ manasaḥ krodha-vegaṁ
+lastmod: 2026-10-18
 ---
 
 # Śrī Śrī Upadeśāmṛta

@@ -2,6 +2,7 @@
 page: 65
 author: Śrīla Narottam Dās Ṭhākur
 first_line: hari haraye namaḥ kṛṣṇa yādavāya namaḥ
+lastmod: 2026-09-15
 ---
 
 # Nāma-saṅkīrtan

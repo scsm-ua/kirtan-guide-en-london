@@ -2,6 +2,7 @@
 page: 78
 author: Śrīla Chandraśekhara Kavi
 first_line: namo namaḥ tulasī mahārāṇī
+lastmod: 2026-09-13
 ---
 
 # Śrī Tulasī-parikramā Gīti

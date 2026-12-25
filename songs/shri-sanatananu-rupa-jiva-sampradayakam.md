@@ -3,6 +3,7 @@ page: 108
 author: Śrīla Bhakti Rakṣak Śrīdhar Dev-Goswāmī Mahārāj
 first_line: śrī-sanātanānurūpa-jīva-sampradāyakaṁ
 alt_first_lines: Śrī Śrī Prema-dhāma-deva Stotram – 51-60. Thursday
+lastmod: 2026-09-13
 ---
 
 # Śrī Śrī Prema-dhāma-deva Stotram

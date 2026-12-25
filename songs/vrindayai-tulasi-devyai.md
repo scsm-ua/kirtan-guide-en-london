@@ -2,6 +2,7 @@
 page: 26
 no-author: 1
 first_line: vṛndāyai tulasī-devyai
+lastmod: 2026-10-27
 ---
 
 # Vandanā

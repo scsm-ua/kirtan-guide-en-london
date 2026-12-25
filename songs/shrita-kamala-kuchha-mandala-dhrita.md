@@ -2,6 +2,7 @@
 page: 263
 author: Śrīla Jayadev Goswāmī
 first_line: śrita-kamalā-kucha-maṇḍala dhṛta-kuṇḍala
+lastmod: 2026-09-16
 ---
 
 # Śrita-kamalā

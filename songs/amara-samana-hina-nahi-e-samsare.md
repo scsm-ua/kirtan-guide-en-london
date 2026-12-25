@@ -2,6 +2,7 @@
 page: 274
 author: Śrīla Bhakti Vinod Ṭhākur
 first_line: āmāra samāna hīna nāhi e saṁsāre
+lastmod: 2026-09-13
 ---
 
 # Āmāra Samāna Hīna Nāhi

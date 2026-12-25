@@ -2,6 +2,7 @@
 page: 119
 author: Śrīla Narottam Dās Ṭhākur
 first_line: ye ānila prema-dhana karuṇā prachura
+lastmod: 2026-09-13
 ---
 
 # Viraha-gīti

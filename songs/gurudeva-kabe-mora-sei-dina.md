@@ -2,6 +2,7 @@
 page: 117
 author: Śrīla Bhakti Vinod Ṭhākur
 first_line: gurudeva! kabe mora sei dina habe
+lastmod: 2026-09-13
 ---
 
 # Gurudeva! Kabe Mora Sei Dina Habe

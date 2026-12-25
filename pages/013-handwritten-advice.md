@@ -1,6 +1,7 @@
 ---
 page: 13
 title: Handwritten Advice
+lastmod: 2026-11-03
 ---
 
 <div style="text-align: center;">

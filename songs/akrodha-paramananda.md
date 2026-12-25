@@ -2,6 +2,7 @@
 page: 126
 author: Śrīla Lochan Dās Ṭhākur
 first_line: akrodha paramānanda nityānanda rāya
+lastmod: 2026-09-13
 ---
 
 # Akrodha Paramānanda Nityānanda Rāya

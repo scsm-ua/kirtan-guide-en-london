@@ -2,6 +2,7 @@
 page: 141
 author: Śrīla Bhakti Rakṣak Śrīdhar Dev-Goswāmī Mahārāj
 first_line: aruṇa vasane sonāra sūraja
+lastmod: 2026-09-13
 ---
 
 # Śrī Śrī Gaurasundarer Āvirbhāva Vāsare

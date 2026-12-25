@@ -2,6 +2,7 @@
 page: 169
 author: Śrīla Bhakti Vinod Ṭhākur
 first_line: (prabhu he!) emana durmati saṁsāra bhitare
+lastmod: 2026-10-29
 ---
 
 # Dainyātmikā

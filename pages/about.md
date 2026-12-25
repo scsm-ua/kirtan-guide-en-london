@@ -1,5 +1,6 @@
 ---
 title: About
+lastmod: 2026-11-26
 ---
 
 # About This Project

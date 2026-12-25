@@ -2,6 +2,7 @@
 page: 333
 author: Śrīla Bhakti Sundar Govinda Dev-Goswāmī Mahārāj
 first_line: mahābhaya śaṅkula e-bhava taraṅginī
+lastmod: 2026-09-13
 ---
 
 # Māyā Duratyayā

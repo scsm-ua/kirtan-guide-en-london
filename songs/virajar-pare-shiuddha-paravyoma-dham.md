@@ -2,6 +2,7 @@
 page: 283
 author: Śrīla Bhakti Vinod Ṭhākur
 first_line: virajāra pāre śuddha paravyoma-dhāma
+lastmod: 2026-09-13
 ---
 
 # Śrī Rādhāṣṭaka

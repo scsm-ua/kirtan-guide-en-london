@@ -2,6 +2,7 @@
 page: 265
 no-author: 1
 first_line: nava-nīrada-nindita-kānti-dharaṁ
+lastmod: 2026-09-13
 ---
 
 # Bhaja Kṛṣṇa-nidhiṁ

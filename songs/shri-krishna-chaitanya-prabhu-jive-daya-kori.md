@@ -2,6 +2,7 @@
 page: 59
 author: Śrīla Bhakti Vinod Ṭhākur
 first_line: śrī-kṛṣṇa-chaitanya prabhu jīve dayā kari’
+lastmod: 2026-09-13
 ---
 
 # Invocation to the book Śaraṇāgati

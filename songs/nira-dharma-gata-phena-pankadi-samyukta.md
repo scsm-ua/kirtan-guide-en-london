@@ -5,6 +5,7 @@ first_line: nīra-dharma-gata phena-paṅkādi-saṁyukta
 alt_first_lines:
   - Śrī Śrī Upadeśāmṛta – Verse 6
   - dṛṣṭaiḥ svabhāva-janitair vapuṣaś cha doṣair
+lastmod: 2026-10-18
 ---
 
 # Śrī Śrī Upadeśāmṛta

@@ -3,6 +3,7 @@ page: 204
 author: Śrīla Bhakti Vinod Ṭhākur
 first_line: sakhi go kemate dhariba parāṇa
 alt_first_lines: Śrī Śikṣāṣṭakam – Kīrtan 7 (c)
+lastmod: 2026-11-18
 ---
 
 # Śrī Śikṣāṣṭakam

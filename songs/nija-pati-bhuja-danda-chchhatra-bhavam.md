@@ -2,6 +2,7 @@
 page: 36
 author: Śrīla Raghunāth Dās Goswāmī Prabhu
 first_line: nija-pati-bhuja-daṇḍa-chchhatra-bhāvaṁ prapadya
+lastmod: 2026-10-18
 ---
 
 # Śrī Śrī Govardhana-vāsa-prārthanā-daśakam

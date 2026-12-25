@@ -2,6 +2,7 @@
 page: 279
 author: Śrīla Narottam Dās Ṭhākur
 first_line: śrī-rūpa-mañjarī-pada sei mora sampada
+lastmod: 2026-11-01
 ---
 
 # Śrī-Rūpa-Mañjarī-pada

@@ -6,6 +6,7 @@ alt_first_lines:
   - Śrī Śikṣāṣṭakam – Verse 1
   - Śrī Śikṣāṣṭakam – Kīrtan 1
   - cheto-darpaṇa-mārjanaṁ
+lastmod: 2026-10-18
 ---
 
 # Śrī Śikṣāṣṭakam

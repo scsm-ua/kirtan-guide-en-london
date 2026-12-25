@@ -2,6 +2,7 @@
 page: 179
 author: Śrīla Bhakti Vinod Ṭhākur
 first_line: sarvasva tomāra, charaṇe sa̐piyā,
+lastmod: 2026-09-13
 ---
 
 # Sarvasva Tomāra

@@ -2,6 +2,7 @@
 page: 55
 author: Śrīla Bhakti Vinod Ṭhākur
 first_line: jīva jāga, jīva jāga, gorāchā̐da bale
+lastmod: 2026-09-13
 ---
 
 # Aruṇodaya-kīrtan

@@ -2,6 +2,7 @@
 page: 176
 author: Śrīla Bhakti Vinod Ṭhākur
 first_line: āmāra jīvana sadā pāpe rata
+lastmod: 2026-09-13
 ---
 
 # Āmāra Jīvana

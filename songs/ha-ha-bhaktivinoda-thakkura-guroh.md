@@ -2,6 +2,7 @@
 page: 295
 author: Śrīla Bhakti Rakṣak Śrīdhar Dev-Goswāmī Mahārāj
 first_line: hā hā bhakti-vinoda-ṭhākura! guroḥ!
+lastmod: 2026-11-01
 ---
 
 # Śrīmad Bhakti Vinod Viraha Daśakam

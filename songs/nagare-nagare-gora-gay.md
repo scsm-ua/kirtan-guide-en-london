@@ -2,6 +2,7 @@
 page: 239
 author: Śrīla Bhakti Vinod Ṭhākur
 first_line: nagare nagare gorā gāya
+lastmod: 2026-09-19
 ---
 
 # Śrī Kṛṣṇera Viṁśottara-śata-nāma

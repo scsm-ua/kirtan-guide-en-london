@@ -1,5 +1,8 @@
 name: Validate Songbook
 
+# Read-only: builds the songbook and runs the checks, commits nothing.
+# To commit the rebuilt json/, see build.yml.
+
 on:
   push:
     branches: [ main ]
@@ -8,7 +11,14 @@ on:
 
 jobs:
   validate:
-    uses: scsm-ua/songbook-md-json-parser/.github/workflows/songbook-validate.yml@v1.9.0
+    uses: scsm-ua/songbook-md-json-parser/.github/workflows/songbook-validate.yml@v1.10.0
+
+    # The inputs with their default values. Change a value to change the behaviour.
+    with:
+      # Fail when meta.lastmod of a song or page is not up to date
+      check-lastmod: true
+      # Fail when the committed json/ differs from the build result ("Project Is Not Built")
+      check-build: true
 
     permissions:
       contents: read

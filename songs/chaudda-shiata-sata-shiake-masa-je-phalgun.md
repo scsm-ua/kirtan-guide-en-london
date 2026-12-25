@@ -2,6 +2,7 @@
 page: 247
 author: Śrīla Kṛṣṇadās Kavirāj Goswāmī
 first_line: chaudda-śata sāta-śake māsa ye phālguna
+lastmod: 2026-09-16
 ---
 
 # Śrī Nimāi Sundar’s Advent

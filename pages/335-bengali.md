@@ -1,6 +1,7 @@
 ---
 page: 335
 title: Bengali – a brief pronunciation guide
+lastmod: 2026-10-18
 ---
 
 # Bengali – a brief pronunciation guide

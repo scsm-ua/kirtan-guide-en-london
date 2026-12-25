@@ -2,6 +2,7 @@
 page: 127
 author: Śrīla Lochan Dās Ṭhākur
 first_line: parama karuṇa pahu̐ dui jana
+lastmod: 2026-09-13
 ---
 
 # Śrī Śrī Gaura-Nityānander Dayā

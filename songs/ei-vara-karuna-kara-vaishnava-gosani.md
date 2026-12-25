@@ -2,6 +2,7 @@
 page: 120
 author: Śrīla Narottam Dās Ṭhākur
 first_line: ei-bāra karuṇā kara vaiṣṇava gosāñi
+lastmod: 2026-09-13
 ---
 
 # Vaiṣṇava Vijñāpti

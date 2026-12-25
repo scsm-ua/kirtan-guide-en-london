@@ -5,6 +5,7 @@ first_line: mā muñcha muñcha māṁ kṛṣṇa!
 styles:
   verses:
     align: left
+lastmod: 2026-09-13
 ---
 
 # Mā Muñcha Pañcha-daśakam

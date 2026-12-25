@@ -2,6 +2,7 @@
 page: 128
 author: Śrīla Bhakti Vinod Ṭhākur
 first_line: ‘dayāl nitāi chaitanya’ ba’le nāch re āmār mana
+lastmod: 2026-09-13
 ---
 
 # Dayāl Nitāi Chaitanya

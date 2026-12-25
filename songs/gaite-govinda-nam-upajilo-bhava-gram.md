@@ -3,6 +3,7 @@ page: 203
 author: Śrīla Bhakti Vinod Ṭhākur
 first_line: gāite govinda-nāma upajila bhāva-grāma
 alt_first_lines: Śrī Śikṣāṣṭakam – Kīrtan 7 (b)
+lastmod: 2026-11-18
 ---
 
 # Śrī Śikṣāṣṭakam

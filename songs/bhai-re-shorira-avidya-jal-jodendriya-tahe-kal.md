@@ -3,6 +3,7 @@ page: 69
 author: Śrīla Bhakti Vinod Ṭhākur
 first_line: bhāi re! śarīra avidyā-jāla jaḍendriya tāhe kāla
 alt_first_lines: śarīra avidyā-jāla jaḍendriya tāhe kāla
+lastmod: 2026-09-13
 ---
 
 # Śrī Prasāda-sevāya Gīti

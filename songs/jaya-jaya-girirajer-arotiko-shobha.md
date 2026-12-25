@@ -2,6 +2,7 @@
 page: 40
 author: Śrīla Bhakti Sundar Govinda Dev-Goswāmī Mahārāj
 first_line: jaya jaya girirājer āratika śobhā
+lastmod: 2026-09-16
 ---
 
 # Śrī Śrī Girirāj-Govardhan Ārati

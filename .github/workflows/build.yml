@@ -1,0 +1,45 @@
+name: Build Songbook
+
+# Builds the songbook and commits the rebuilt json/ to the branch, as "build [skip ci]".
+#
+# It runs:
+#   - when the label "build" is added to a pull request (the workflow removes the label afterwards);
+#   - by hand: Actions tab -> Build Songbook -> Run workflow -> pick the branch.
+#
+# To build on every push to a pull request instead of by the label:
+#   1. under "pull_request:" delete the line "types: [ labeled ]";
+#   2. in the job, delete the line that starts with "if:".
+# "pull_request:" without "types" means: opened, reopened, and every new commit.
+# "pull-requests: write" is then not needed, it is only for removing the label.
+#
+# After the commit, the build reports the check "validate / test" on it, see "report-check" below.
+
+on:
+  pull_request:
+    types: [ labeled ]
+  workflow_dispatch:
+
+concurrency:
+  group: build-${{ github.head_ref || github.ref }}
+
+jobs:
+  build:
+    if: github.event_name == 'workflow_dispatch' || github.event.label.name == 'build'
+    uses: scsm-ua/songbook-md-json-parser/.github/workflows/songbook-build.yml@v1.10.0
+
+    # The inputs with their default values. Change a value to change the behaviour.
+    with:
+      # Fail when meta.lastmod of a song or page is not up to date
+      check-lastmod: true
+      # The bot commit has [skip ci], so no validation runs for it. The build reports the result of
+      # its own checks on that commit under this name. It must be the name of the check that the
+      # rule on main requires: "<job name in validate.yml> / test". Empty: report nothing.
+      report-check: 'validate / test'
+
+    permissions:
+      # push the commit
+      contents: write
+      # report the check on the bot commit
+      checks: write
+      # remove the label
+      pull-requests: write

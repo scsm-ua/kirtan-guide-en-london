@@ -2,6 +2,7 @@
 page: 24
 author: Śrīla Kṛṣṇadās Kavirāj Goswāmī
 first_line: dīvyad-vṛndāraṇya-kalpa-drumādhaḥ
+lastmod: 2026-09-13
 ---
 
 # Śrī Śrī Guru-Gaurāṅga-Gāndharvā-Govindasundarjīu

@@ -2,6 +2,7 @@
 page: 173
 author: Śrīla Bhakti Vinod Ṭhākur
 first_line: hari he! prapañche poḍiyā, agati hoiyā,
+lastmod: 2026-09-13
 ---
 
 # Bhajan-lālasā

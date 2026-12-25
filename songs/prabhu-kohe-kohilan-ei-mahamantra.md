@@ -2,6 +2,7 @@
 page: 151
 author: Śrīla Vṛndāvan Dās Ṭhākur
 first_line: prabhu kahe – “kahilāṅ ei mahāmantra...”
+lastmod: 2026-09-13
 ---
 
 # Prabhu Kahe – Kahilāṅ ei Mahāmantra

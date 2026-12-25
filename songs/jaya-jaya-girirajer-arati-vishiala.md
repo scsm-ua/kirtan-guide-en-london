@@ -2,6 +2,7 @@
 page: 39
 author: Śrīla Bhakti Sundar Govinda Dev-Goswāmī Mahārāj
 first_line: jaya jaya girirājer ārati viśāla
+lastmod: 2026-09-15
 ---
 
 # Śrī Govinda Kuṇḍa Gupta-Govardhan Ārati
